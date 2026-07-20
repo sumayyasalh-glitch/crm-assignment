@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+crm-backend/node_modules/
+crm-frontend/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build output
+dist
+build
+.DS_Store
+
+# Environment files
+.env
+crm-backend/.env
+crm-frontend/.env
+
+# IDE/editor folders
+.vscode/
+.idea/
